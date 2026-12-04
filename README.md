@@ -1,2 +1,16 @@
 # tahoe-efi-t480s
 My EFI for a T480s that runs macOS 26.7.3 Tahoe.
+
+What doesn't work:
+AirDrop, Handoff, Universal Clipboard (everything that requires a Broadcom wifi card basically)
+
+Specifications:
+Model : Lenovo ThinkPad T480s
+Storage : Intel 7600p
+CPU : Intel i7-8650U
+Graphices : Intel UHD Graphics 620
+SMBIOS : MacBookPro16,1
+WI-FI card: Intel Dual Band Wireless-AC 8265
+OpenCore version : 1.0.8 DEBUG
+
+Make sure to open ProperTree, open the config.plist, go to Root > PlatformInfo > Generic and replace all of the values that say "REPLACE" with the values in the OpenCore guide, specifically here : https://dortania.github.io/OpenCore-Install-Guide/config-laptop.plist/kaby-lake.html#platforminfo
