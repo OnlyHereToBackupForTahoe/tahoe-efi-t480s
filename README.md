@@ -13,4 +13,5 @@ SMBIOS : MacBookPro16,1
 WI-FI card: Intel Dual Band Wireless-AC 8265
 OpenCore version : 1.0.8 DEBUG
 
+Decompress the file first.
 Make sure to open ProperTree, open the config.plist, go to Root > PlatformInfo > Generic and replace all of the values that say "REPLACE" with the values in the OpenCore guide, specifically here : https://dortania.github.io/OpenCore-Install-Guide/config-laptop.plist/kaby-lake.html#platforminfo
