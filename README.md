@@ -12,7 +12,7 @@ Specifications:
 Model : Lenovo ThinkPad T480s
 Storage : Intel 7600p
 CPU : Intel i7-8650U
-Graphices : Intel UHD Graphics 620
+Graphics : Intel UHD Graphics 620
 SMBIOS : MacBookPro16,1
 WI-FI card: Intel Dual Band Wireless-AC 8265
 OpenCore version : 1.0.8 DEBUG
