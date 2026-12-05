@@ -1,3 +1,5 @@
+<img width="1920" height="1080" alt="Screenshot 2026-12-05 at 11 52 30" src="https://github.com/user-attachments/assets/cef2dde3-a64d-479f-8bd6-891fc8d1237e" />
+<img width="1920" height="1080" alt="Screenshot 2026-12-05 at 11 52 48" src="https://github.com/user-attachments/assets/68f5daf2-b754-482f-aee0-266e4916764d" />
 # tahoe-efi-t480s
 My EFI for a T480s that runs macOS 26.7.3 Tahoe.
 
