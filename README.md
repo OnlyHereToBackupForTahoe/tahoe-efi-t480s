@@ -1,7 +1,7 @@
 # tahoe-efi-t480s
 My EFI for a T480s that runs macOS 26.7.3 Tahoe.
 
-
+Here is the information screen.
 <img width="1920" height="1080" alt="Screenshot 2026-12-05 at 11 52 48" src="https://github.com/user-attachments/assets/68f5daf2-b754-482f-aee0-266e4916764d" />
 
 
